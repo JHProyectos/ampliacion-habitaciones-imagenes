@@ -1,26 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 560" width="880" height="560" font-family="Arial, Helvetica, sans-serif" font-size="13">
-  <rect width="880" height="560" fill="#ffffff"/>
-  <text x="440" y="24" text-anchor="middle" font-size="16" font-weight="bold">Banco + cabina de filtrado de la pileta (croquis esquemático)</text>
-  <text x="440" y="44" text-anchor="middle" fill="#555">Vista de frente. Alturas a escala aproximada (1 px = 2,5 mm). Anchos y posiciones solo ilustrativos.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" width="940" height="600" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <rect width="940" height="600" fill="#ffffff"/>
+  <text x="470" y="24" text-anchor="middle" font-size="16" font-weight="bold">Cabina de filtrado entre el banco y la pileta (croquis esquemático)</text>
+  <text x="470" y="44" text-anchor="middle" fill="#555">Vista de frente. Alturas a escala aproximada (1 px = 2,5 mm). Anchos y posiciones solo ilustrativos.</text>
 
   <!-- pared del fondo -->
   <rect x="20" y="54" width="620" height="10" fill="#bdbdbd"/>
   <text x="26" y="62" font-size="10" fill="#333">pared del fondo</text>
 
   <!-- terreno -->
-  <rect x="20" y="270" width="840" height="230" fill="#e8f0d8"/>
-  <line x1="20" y1="270" x2="860" y2="270" stroke="#4a7a2a" stroke-width="3"/>
+  <rect x="20" y="270" width="900" height="270" fill="#e8f0d8"/>
+  <line x1="20" y1="270" x2="920" y2="270" stroke="#4a7a2a" stroke-width="3"/>
   <text x="26" y="288" fill="#4a7a2a">nivel del patio</text>
 
-  <!-- banco bajo -->
-  <rect x="30" y="82" width="270" height="188" fill="#e9cfa6" stroke="#7a5a2a" stroke-width="2"/>
-  <text x="165" y="170" text-anchor="middle" font-size="14">Banco bajo</text>
-  <text x="165" y="190" text-anchor="middle" fill="#555">470 mm de alto</text>
+  <!-- banco bajo (aparte de la cabina) -->
+  <rect x="30" y="82" width="230" height="188" fill="#e9cfa6" stroke="#7a5a2a" stroke-width="2"/>
+  <text x="145" y="170" text-anchor="middle" font-size="14">Banco bajo</text>
+  <text x="145" y="190" text-anchor="middle" fill="#555">470 mm de alto</text>
 
   <!-- cabina semienterrada -->
   <rect x="320" y="92" width="230" height="350" fill="#f4f1e6" stroke="#333" stroke-width="2.5"/>
-  <rect x="316" y="82" width="238" height="10" fill="#e9cfa6" stroke="#7a5a2a" stroke-width="2"/>
-  <text x="435" y="76" text-anchor="middle" font-size="12" fill="#7a5a2a">tapa removible, al nivel del banco (470 mm)</text>
+  <rect x="316" y="82" width="238" height="10" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+  <text x="435" y="76" text-anchor="middle" font-size="13" font-weight="bold">Cabina de filtrado</text>
+  <text x="435" y="64" text-anchor="middle" font-size="11" fill="#555">tapa removible</text>
+
+  <!-- indicador entre banco y pileta -->
+  <g stroke="#a33" stroke-width="1.5" fill="#a33">
+    <line x1="262" y1="130" x2="314" y2="130"/><polygon points="314,126 322,130 314,134"/><polygon points="270,126 262,130 270,134"/>
+  </g>
+  <text x="290" y="120" text-anchor="middle" font-size="11" fill="#a33">entre</text>
+  <g stroke="#a33" stroke-width="1.5" fill="#a33">
+    <line x1="556" y1="130" x2="684" y2="130"/><polygon points="684,126 692,130 684,134"/><polygon points="564,126 556,130 564,134"/>
+  </g>
+  <text x="620" y="120" text-anchor="middle" font-size="11" fill="#a33">el banco y la pileta</text>
 
   <!-- base del filtro -->
   <rect x="330" y="408" width="126" height="24" fill="#b5b5b5" stroke="#555"/>
@@ -31,7 +42,6 @@
   <rect x="428" y="132" width="30" height="8" fill="#333"/>
   <text x="393" y="280" text-anchor="middle" font-size="13">Filtro VC 10</text>
   <text x="393" y="298" text-anchor="middle" font-size="12">700 mm, Ø 290</text>
-  <!-- cota filtro -->
   <g stroke="#222" stroke-width="1.2"><line x1="326" y1="128" x2="326" y2="408"/><line x1="322" y1="128" x2="330" y2="128"/><line x1="322" y1="408" x2="330" y2="408"/></g>
 
   <!-- bomba -->
@@ -39,9 +49,9 @@
   <rect x="478" y="357" width="28" height="13" fill="#9ec6dd" stroke="#111"/>
   <text x="503" y="430" text-anchor="middle" font-size="11">bomba con prefiltro</text>
   <!-- tablero -->
-  <rect x="496" y="108" width="40" height="46" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
-  <text x="516" y="170" text-anchor="middle" font-size="11">tablero</text>
-  <text x="516" y="183" text-anchor="middle" font-size="11">estanco</text>
+  <rect x="496" y="150" width="40" height="46" fill="#d9d9d9" stroke="#333" stroke-width="2"/>
+  <text x="516" y="212" text-anchor="middle" font-size="11">tablero</text>
+  <text x="516" y="225" text-anchor="middle" font-size="11">estanco</text>
 
   <!-- rejilla ventilación -->
   <g stroke="#333" stroke-width="2"><line x1="550" y1="250" x2="562" y2="250"/><line x1="550" y1="256" x2="562" y2="256"/><line x1="550" y1="262" x2="562" y2="262"/></g>
@@ -54,7 +64,7 @@
   <polygon points="428,509 442,509 435,523" fill="#2a6fa8"/>
   <text x="448" y="520" fill="#2a6fa8" font-size="12">a pozo absorbente / pluvial</text>
 
-  <!-- cota enterrada y total -->
+  <!-- cotas -->
   <g stroke="#222" stroke-width="1.2" fill="#222">
     <line x1="14" y1="82" x2="14" y2="270"/><line x1="10" y1="82" x2="18" y2="82"/><line x1="10" y1="270" x2="18" y2="270"/>
     <line x1="590" y1="270" x2="590" y2="442"/><line x1="586" y1="270" x2="594" y2="270"/><line x1="586" y1="442" x2="594" y2="442"/>
@@ -64,18 +74,25 @@
   <text x="598" y="346" font-size="12">alto total:</text>
   <text x="598" y="362" font-size="12">≈ 900 mm</text>
 
-  <!-- pileta -->
-  <rect x="710" y="50" width="150" height="220" fill="#e8dcc0" stroke="#7a6a4a" stroke-width="2"/>
-  <rect x="722" y="62" width="126" height="190" fill="#8fbfdc" stroke="#4a7a9a"/>
-  <text x="785" y="150" text-anchor="middle" font-size="14">Pileta</text>
-  <text x="785" y="170" text-anchor="middle" fill="#234" font-size="12">borde a 550 mm</text>
+  <!-- pileta: 550 mm sobre el piso y 600 mm bajo el piso -->
+  <rect x="690" y="50" width="140" height="460" fill="#e8dcc0" stroke="#7a6a4a" stroke-width="2"/>
+  <rect x="702" y="62" width="116" height="436" fill="#8fbfdc" stroke="#4a7a9a"/>
+  <line x1="690" y1="270" x2="830" y2="270" stroke="#4a7a2a" stroke-width="3"/>
+  <text x="760" y="170" text-anchor="middle" font-size="14">Pileta</text>
+  <g stroke="#222" stroke-width="1.2" fill="#222">
+    <line x1="850" y1="50" x2="850" y2="510"/><line x1="846" y1="50" x2="854" y2="50"/><line x1="846" y1="270" x2="854" y2="270"/><line x1="846" y1="510" x2="854" y2="510"/>
+  </g>
+  <text x="858" y="156" font-size="12">550 mm</text>
+  <text x="858" y="172" font-size="12">sobre el piso</text>
+  <text x="858" y="386" font-size="12">600 mm</text>
+  <text x="858" y="402" font-size="12">bajo el piso</text>
 
   <!-- cañerías -->
   <g stroke="#555" stroke-width="5" fill="none">
-    <path d="M536 392 L690 392 L690 235 L722 235"/>
+    <path d="M536 392 L670 392 L670 235 L702 235"/>
     <path d="M458 190 L480 190 L480 357"/>
   </g>
   <text x="560" y="414" font-size="12" fill="#555">tubería enterrada</text>
 
-  <text x="30" y="545" fill="#555" font-size="12">Orden y tamaños de bomba, tablero y cañerías son ilustrativos: dependen del equipo que se compre.</text>
+  <text x="30" y="580" fill="#555" font-size="12">Orden y tamaños de bomba, tablero y cañerías son ilustrativos: dependen del equipo que se compre.</text>
 </svg>
