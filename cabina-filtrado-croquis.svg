@@ -56,10 +56,10 @@
   <g stroke="#333" stroke-width="2"><line x1="550" y1="250" x2="562" y2="250"/><line x1="550" y1="256" x2="562" y2="256"/><line x1="550" y1="262" x2="562" y2="262"/></g>
   <text x="566" y="258" font-size="12">rejilla de ventilación</text>
 
-  <!-- grava y desagüe -->
-  <rect x="300" y="442" width="270" height="34" fill="#cfcfcf" stroke="#777" stroke-dasharray="4 3"/>
-  <text x="435" y="464" text-anchor="middle" font-size="12">lecho de grava + desagüe</text>
-  <line x1="435" y1="476" x2="435" y2="515" stroke="#2a6fa8" stroke-width="3"/>
+  <!-- sumidero y desagüe -->
+  <rect x="400" y="442" width="70" height="30" fill="#cfcfcf" stroke="#555" stroke-width="2"/><rect x="424" y="452" width="22" height="16" rx="3" fill="#444"/>
+  <text x="478" y="460" font-size="12">sumidero + bomba de achique</text>
+  <line x1="435" y1="472" x2="435" y2="515" stroke="#2a6fa8" stroke-width="3"/>
   <polygon points="428,509 442,509 435,523" fill="#2a6fa8"/>
   <text x="448" y="520" fill="#2a6fa8" font-size="12">a pozo absorbente / pluvial</text>
 
